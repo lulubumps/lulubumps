@@ -1,3 +1,17 @@
+<div align="center">
+
+# 🎄 Merry Christmas, GitHub! 🎅
+
+**Wishing you a little magic, good music, and code that works on the first try.**
+
+✨ 🎁 ❄️ 🎁 ✨
+
+*May your commits be merry and your bugs be few.*
+
+</div>
+
+---
+
 <img src="67432.png" alt="Presentation"/>
 
 - 👋 Hi, I’m @lulubumps and this is my non-streamer side... so, since I'm on Github, this is my nerdy side (yes, codes and codes).
