@@ -40,10 +40,11 @@ jobs:
 
           cp "$backup" README.md
           rm "$backup"
+          rm ".github/workflows/restore-christmas-readme.yml"
 
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add README.md "$backup"
+          git add README.md "$backup" ".github/workflows/restore-christmas-readme.yml"
 
           if git diff --cached --quiet; then
             echo "No changes to commit."
